@@ -27,6 +27,7 @@ Mode |               LastWriteTime |        Length Name
 -a---- |       10/3/2019   7:46 AM |          2918 Monday.log
 -a---- |       10/3/2019   7:47 AM |          2918 Wednesday.log
 
+```
 +-- _config.yml
 +-- _drafts
 |   +-- begin-with-the-crazy-ideas.textile
@@ -44,3 +45,4 @@ Mode |               LastWriteTime |        Length Name
 |   +-- members.yml
 +-- _site
 +-- index.html
+```
