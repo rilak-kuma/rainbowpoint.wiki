@@ -42,7 +42,7 @@ Back-end 지연 응답 전문 오류 처리
 - 재전송 횟수
 - 오류 전송 
 ### 1.7. 제품
-MCI 제품에는 티맥스의 AnyLink 등이 있다.
+MCI 제품에는 티맥스의 AnyLink 등이 있다. SS社 등에서 사용중이다.
 
 ## 2. EAI
 Enterprise Application Integration
